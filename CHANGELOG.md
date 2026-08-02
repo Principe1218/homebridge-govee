@@ -7,6 +7,7 @@ All notable changes to `@homebridge-plugins/homebridge-govee` will be documented
 ### Changed
 
 - fix: implement the H7107's oscillation toggle, which threw a not-implemented error when tapped (#1334)
+- fix: also send the H7107's oscillation command as the multiSync frame the fan itself uses, since the first shape only turned it off sometimes (#1334)
 
 ## v11.32.1 (2026-08-02)
 
