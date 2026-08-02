@@ -2,6 +2,12 @@
 
 All notable changes to `@homebridge-plugins/homebridge-govee` will be documented in this file.
 
+## v11.32.2 (Pending Release)
+
+### Changed
+
+- fix: implement the H7107's oscillation toggle, which threw a not-implemented error when tapped (#1334)
+
 ## v11.32.1 (2026-08-02)
 
 ### Changed
